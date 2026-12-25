@@ -12,6 +12,8 @@ int main(){
     const int ScreenHeight = 960;
     InitWindow(ScreenWidth,ScreenHeight,"Bullet hell");
     Texture2D background = LoadTexture("Assets/Mokou1.png");
+    Image icon = LoadImage("Assets/miyonga.png");
+    SetWindowIcon(icon);
   // PLAYER
     Player player = { (ScreenWidth/6+ScreenWidth/4),ScreenHeight/2};
     int CircleRadius = 5;
